@@ -24,7 +24,7 @@ SubscribedState - on click it detaches the button and switches to Unsubscribed. 
 UnsubscribedState - on click it attaches the button and switches to Subscribed. On an event it does nothing. Label is Unsubscribed.
 
 TASK 2 - 
-OPEN THE final uml diagram.drawio file in draw.io website to see the class diagram or I Have attach a screenshot too (UML Diagram screenshot).
+OPEN THE final uml diagram.drawio.png .
 
 TASK 3 - 
 How to run:
